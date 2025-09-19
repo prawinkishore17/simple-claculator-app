@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LearnAndMaster</string>
+    <string name="enter_b">Enter B</string>
+    <string name="enter_the_first_number">Enter the first number</string>
+    <string name="enter_the_second_number">Enter the second number</string>
+    <string name="add">+</string>
+    <string name="sub">-</string>
+    <string name="mul">*</string>
+    <string name="div">/</string>
+    <string name="result">result</string>
+</resources>
